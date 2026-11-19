@@ -12,6 +12,10 @@ INFAMOUS should become an identifiable editorial brand covering the most enterta
 
 **Viewer promise:** "The moments that made the stream—and the context that makes them worth watching."
 
+**Founder-confirmed creative constraint (2026-11-19):** INFAMOUS is a **faceless, voice-free highlights page**. The owner does not appear, speak, narrate, or join streamer footage. Edits rely on the authentic streamer/game audio, high-quality source moments, thoughtful pacing, crop/visual framing, and concise onscreen text where necessary. Do not propose creator-on-camera commentary, original voiceovers, AI-voice narration, or fake reactions as standard formats. Review the originality and licensing limitations of third-party-only clip accounts instead of pretending that a text overlay guarantees monetization.
+
+**Starting baseline (user-reported):** YouTube approximately four legacy subscribers (possibly user's own/friends' accounts), Instagram zero followers/views, Facebook Page zero followers/views; accounts cross-posted an initial 30-second streamer/gameplay Short on 2026-11-19. Treat the operation as a cold start. Public view counts and private retention metrics have not been verified.
+
 **Initial positioning choice (hypothesis):**
 - Umbrella identity: **INFAMOUS**.
 - Current handle `@infamous-gta` and public GTA6-oriented description remain relevant but narrow. Avoid confusing viewers with non-GTA material until the positioning is deliberately reconciled.
@@ -95,15 +99,15 @@ Initial thresholds: >=80 fast-track to edit review; 65–79 develop a better ang
 | --- | --- | --- |
 | The moment | 15–35 seconds | One incident, instant context, fast payoff |
 | The setup and twist | 30–60 seconds | Understandable mini-story; stronger repeat value |
-| The explained moment | 45–90 seconds | Original commentary contextualizing *why* it matters |
-| One stream in a story | 4–8 minutes, 16:9 | Original, structured recap with setup / sequence / consequence |
-| The week in streaming | 6–12 minutes, 16:9 | Repeatable editorial destination, not a stitched compilation |
+| The contextual highlight | 30–60 seconds | Only authentic source audio and brief readable text showing the cause and consequence |
+| One stream in moments | 3–6 minutes, 16:9 | If rights and editorial quality permit, an intentional sequence of original streamer moments with onscreen chronology, no narrator |
+| The week in moments | Optional 4–8 minutes, 16:9 | A coherent, creator-authorized timeline with text context, not a random stitched compilation |
 
 YouTube technically supports vertical Shorts up to 3 minutes; >60-second Shorts with active copyright claims can be globally blocked. Favor shorter formats initially because the editorial goal is succinctness, *not* because 60 seconds is YouTube's maximum.
 
 Suggested series identifiers: **GTA Gone Wrong**, **Stream Chat Lost It**, **The Moment Explained**, **This Week Was Unreal**. A title must accurately describe the incident, not promise a payoff that does not exist.
 
-**Minimum edit shape:** immediate context-bearing visual/audio -> one-line setup -> escalation -> actual payoff -> purposeful cut. Start at the reaction if it is comprehensible; otherwise include the cause before it. Never add a fake reaction, altered quote or synthetic dialogue pretending to be the streamer.
+**Minimum edit shape:** immediate context-bearing visual/audio -> one-line setup -> escalation -> actual payoff -> purposeful cut. Use the creator's own natural speech/audio. The owner is never a narrator or visible host. Start at the reaction if it is comprehensible; otherwise include the cause before it. Never add a fake reaction, altered quote or synthetic dialogue pretending to be the streamer.
 
 ## 7. Platform-specific packaging
 
@@ -167,7 +171,7 @@ The repo JSON ledger is a starting point, not a production-grade multi-platform 
 **Days 11–20 — attribution and iteration**
 - Run daily 24h and 72h scorecards and inspect weak openings rather than blindly increasing upload volume.
 - Prioritize formats that create *shares and follows* as well as watch time.
-- Trial a 4–8 minute contextual recap if underlying source rights and original storyline permit.
+- Trial an entirely non-narrated, caption-led longer highlights story only if underlying source rights and genuinely coherent source material permit.
 - Fix reliability problems revealed by actual service checks.
 
 **Days 21–30 — disciplined scale**
@@ -208,5 +212,6 @@ Pursue revenue in this order **only after evidence**:
 - No existing app/channel settings were altered.
 - No content was automatically published or scheduled.
 - No marketing claim about being a "successful creator" or guaranteed viral formula is made.
+- No founder voiceover, face video, synthetic host, or personal appearance has been assumed. Authentic streamer audio is permitted in the creative specification, subject to source rights.
 
 **Next engineering change, after review:** align `stream-highlights` with the actual three target platforms, extend ledger to source intervals and platform-specific post state, implement auditable editorial scorecards, and add a reliable analytics ingestion path. Treat those as tracked engineering tasks, not as implemented functionality.
