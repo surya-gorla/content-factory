@@ -1,0 +1,39 @@
+{
+  "id": "my-new-channel",
+  "display_name": "My New Channel",
+  "niche": "Describe the niche & audience here",
+  "openshorts": {
+    "output_format": "auto",
+    "clip_min_seconds": 15,
+    "clip_max_seconds": 55,
+    "target_clips": null,
+    "layouts": [
+      "auto"
+    ],
+    "subtitle_style": "karaoke"
+  },
+  "copywriting": {
+    "tone": "Direct, curiosity-driven, high-retention",
+    "title_max_chars": 85,
+    "include_shorts_tag": true,
+    "hashtags": [
+      "#shorts",
+      "#clips"
+    ],
+    "cta": "Follow for daily clips."
+  },
+  "publishing": {
+    "platforms": [
+      "youtube",
+      "instagram",
+      "tiktok"
+    ],
+    "postiz_channel_names": [],
+    "timezone": "Asia/Kolkata",
+    "default_slots": [
+      "18:00",
+      "21:00"
+    ],
+    "require_approval": true
+  }
+}

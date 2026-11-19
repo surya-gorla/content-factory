@@ -1,0 +1,12 @@
+# Linked / cloned third-party runtime stacks
+services/
+output/
+
+# Secrets & local env overrides
+.env
+.env.*
+*.secret
+
+# OS / Editor
+.DS_Store
+Thumbs.db

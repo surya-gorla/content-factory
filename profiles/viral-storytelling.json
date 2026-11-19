@@ -1,0 +1,41 @@
+{
+  "id": "viral-storytelling",
+  "display_name": "Viral Storytelling & Commentary",
+  "niche": "Fast-paced stories, breakdowns, pop-culture, business case studies",
+  "openshorts": {
+    "output_format": "auto",
+    "clip_min_seconds": 15,
+    "clip_max_seconds": 45,
+    "target_clips": null,
+    "layouts": [
+      "auto",
+      "punch_in"
+    ],
+    "subtitle_style": "karaoke"
+  },
+  "copywriting": {
+    "tone": "Punchy pattern-interrupt opener, high curiosity gap, zero fluff",
+    "title_max_chars": 75,
+    "include_shorts_tag": true,
+    "hashtags": [
+      "#storytime",
+      "#viral",
+      "#shorts"
+    ],
+    "cta": "Part 2 or full breakdown? Follow so you do not miss it."
+  },
+  "publishing": {
+    "platforms": [
+      "youtube",
+      "instagram",
+      "tiktok"
+    ],
+    "postiz_channel_names": [],
+    "timezone": "Asia/Kolkata",
+    "default_slots": [
+      "17:30",
+      "20:30"
+    ],
+    "require_approval": true
+  }
+}

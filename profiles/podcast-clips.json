@@ -1,0 +1,41 @@
+{
+  "id": "podcast-clips",
+  "display_name": "Podcast & Interview Clips",
+  "niche": "Talking-head podcasts, founder interviews, and long-form conversations",
+  "openshorts": {
+    "output_format": "auto",
+    "clip_min_seconds": 20,
+    "clip_max_seconds": 58,
+    "target_clips": null,
+    "layouts": [
+      "auto",
+      "punch_in"
+    ],
+    "subtitle_style": "karaoke"
+  },
+  "copywriting": {
+    "tone": "Sharp hook from the strongest quote or contrarian claim; conversational",
+    "title_max_chars": 80,
+    "include_shorts_tag": true,
+    "hashtags": [
+      "#podcast",
+      "#podcastclips",
+      "#shorts"
+    ],
+    "cta": "What do you think? Drop it in the comments."
+  },
+  "publishing": {
+    "platforms": [
+      "youtube",
+      "instagram",
+      "tiktok"
+    ],
+    "postiz_channel_names": [],
+    "timezone": "Asia/Kolkata",
+    "default_slots": [
+      "18:30",
+      "21:30"
+    ],
+    "require_approval": true
+  }
+}

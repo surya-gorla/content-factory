@@ -1,0 +1,41 @@
+{
+  "id": "tech-tutorials",
+  "display_name": "Tech, AI & Tutorials",
+  "niche": "Coding demos, AI tools, product walkthroughs, and screen recordings",
+  "openshorts": {
+    "output_format": "auto",
+    "clip_min_seconds": 20,
+    "clip_max_seconds": 60,
+    "target_clips": null,
+    "layouts": [
+      "auto"
+    ],
+    "subtitle_style": "classic"
+  },
+  "copywriting": {
+    "tone": "Clear, practical, outcome-first (e.g., How to X in 40 seconds)",
+    "title_max_chars": 85,
+    "include_shorts_tag": true,
+    "hashtags": [
+      "#ai",
+      "#tech",
+      "#coding",
+      "#shorts"
+    ],
+    "cta": "Save this for your next build."
+  },
+  "publishing": {
+    "platforms": [
+      "youtube",
+      "instagram",
+      "tiktok"
+    ],
+    "postiz_channel_names": [],
+    "timezone": "Asia/Kolkata",
+    "default_slots": [
+      "19:00",
+      "22:00"
+    ],
+    "require_approval": true
+  }
+}
