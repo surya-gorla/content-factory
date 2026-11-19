@@ -1,6 +1,6 @@
 # INFAMOUS — First 30 Days and Clip Review Card (Proposal)
 
-This document makes [the operating playbook](./INFAMOUS_MEDIA_OPERATING_PLAYBOOK.md) executable without publishing prematurely. The existing `AGENTS.md` user approval gate always takes precedence.
+This document makes [the operating playbook](./INFAMOUS_MEDIA_OPERATING_PLAYBOOK.md) executable without publishing prematurely. **Creative brief:** 100% faceless owner, no owner voice or narration, authentic streamer/game audio and source moments, text overlays optional. The baseline is approximately 4 legacy YouTube subscribers and zero Instagram/Facebook followers; no credible algorithmic performance baseline yet. The existing `AGENTS.md` user approval gate always takes precedence.
 
 ## A. Account readiness audit
 
@@ -50,9 +50,9 @@ editor:
 
 - [ ] Footage has a recorded legal use basis / permissions, and any included music/third-party content is addressed
 - [ ] Correct stream, creator, date/context; no fabricated reactions, claims or deceptively edited quotations
-- [ ] Strong visual or story hook in opening 1–2 seconds, comprehensible to a new viewer
+- [ ] Strong visual or story hook in opening 1–2 seconds, comprehensible to a new viewer; no owner voiceover or personal appearance
 - [ ] Reasonable setup, escalation and satisfying payoff; no generic filler or deceptive "watch to end" CTA
-- [ ] Meaningful original contribution beyond borders, zoom, speed, subtitles or watermark
+- [ ] Distinct editorial selection and coherent sequence; avoid generic re-uploads, and do not claim that captions, cuts or source credit alone are enough for originality or monetization eligibility
 - [ ] Caption text checked against actual dialogue; names, slang and jokes accurately rendered
 - [ ] 9:16 crop tracks the person and relevant gameplay; original aspect/lossless source retained
 - [ ] Audio intelligible, no harsh peaks, copyrighted background music evaluated
@@ -105,6 +105,8 @@ The proposed pace is **approximately one fully approved edit per day** at first,
 | Returning audience | Where platform provides a credible metric |
 | Rights / monetization status | Claim, removal, originality or eligibility warnings |
 | Editor learning | Specific next test, not "post more" |
+
+**Cold-start clip baseline:** The founder's uploaded pilot file is a ~30.16 second MP4, 720x1280 H.264 at 30fps, HE-AAC stereo and approximately 5.18MB. It has a persistent onscreen hook, upper-half streamer reaction and lower-half GTA-style gameplay. Embedded MP4 metadata does not contain platform captions, hashtags, upload date, public view counts or retention. Do not invent those details. The visible hook says *Speed found a homeless NPC and gave him money*. This is an editorial sample, not evidence of audience performance.
 
 **No universal pass/fail percentages.** Compare to the median of similar-length clips on the same platform after a sufficient sample. Review 24h, 72h and 7d trends; distribution can be delayed.
 
