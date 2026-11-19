@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "defaults": {
+    "lookback_hours": 72,
+    "min_clip_views": 500,
+    "max_per_channel": 5,
+    "default_profile": "stream-highlights"
+  },
+  "channels": [
+    {
+      "name": "Example YouTube Streamer (replace or enable)",
+      "platform": "youtube",
+      "handle": "@MrBeast",
+      "channel_id": null,
+      "mode": "videos",
+      "profile": "viral-storytelling",
+      "enabled": false
+    },
+    {
+      "name": "Example Twitch Streamer (needs free TWITCH_CLIENT_ID/SECRET)",
+      "platform": "twitch",
+      "handle": "kaicenat",
+      "mode": "clips",
+      "profile": "stream-highlights",
+      "enabled": false
+    },
+    {
+      "name": "Example Kick Streamer",
+      "platform": "kick",
+      "handle": "xqc",
+      "mode": "clips",
+      "profile": "stream-highlights",
+      "enabled": false
+    }
+  ]
+}

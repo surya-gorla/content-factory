@@ -1,0 +1,43 @@
+{
+  "id": "stream-highlights",
+  "display_name": "Livestream & Gaming Highlights",
+  "niche": "Twitch, Kick, and YouTube livestream reactions, funny moments, and hype clips",
+  "openshorts": {
+    "output_format": "auto",
+    "clip_min_seconds": 15,
+    "clip_max_seconds": 45,
+    "target_clips": 5,
+    "layouts": [
+      "auto",
+      "split_screen",
+      "punch_in"
+    ],
+    "subtitle_style": "bold"
+  },
+  "copywriting": {
+    "tone": "High-energy, punchy 1-line hook capturing the reaction or twist; no clickbait fluff",
+    "title_max_chars": 75,
+    "include_shorts_tag": true,
+    "hashtags": [
+      "#streamclips",
+      "#gaming",
+      "#highlights",
+      "#shorts"
+    ],
+    "cta": "Wait for the reaction at the end"
+  },
+  "publishing": {
+    "platforms": [
+      "youtube",
+      "instagram",
+      "tiktok"
+    ],
+    "postiz_channel_names": [],
+    "timezone": "Asia/Kolkata",
+    "default_slots": [
+      "19:00",
+      "22:00"
+    ],
+    "require_approval": true
+  }
+}
